@@ -1,13 +1,13 @@
 # Options
 
-### **Option**: `teleport-on-join`
+### `teleport-on-join`
 
 **Default value**: `false`
 
 **Description**: Teleports the player to spawn when joining the server
 
 
-### **Option**: `teleport-on-first-join`
+### `teleport-on-first-join`
 
 **Default value**: `false`
 
@@ -15,14 +15,14 @@
 
 ***
 
-### **Option**: `teleport-out-of-void`
+### `teleport-out-of-void`
 
 **Default value**: `false`
 
 **Description**: Teleports the player to spawn when falling into the void
 
 
-### **Option**: `void-check-height`
+### `void-check-height`
 
 **Default value**: `-64`
 
@@ -30,14 +30,14 @@
 
 ***
 
-### **Option**: `teleport-on-respawn`
+### `teleport-on-respawn`
 
 **Default value**: `false`
 
 **Description**: Teleports the player to spawn on death
 
 
-### **Option**: `ignore-bed-spawn`
+### `ignore-bed-spawn`
 
 **Default value**: `false`
 
@@ -45,7 +45,7 @@
 
 ***
 
-### **Option**: `fall-damage`
+### `fall-damage`
 
 **Default value**: `false`
 
