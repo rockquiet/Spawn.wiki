@@ -50,3 +50,11 @@
 **Default value**: `false`
 
 **Description**: Toggle if the player receives fall damage on teleport
+
+***
+
+# Messages
+
+Basic formatting with `&` codes is supported.
+
+Any message can be disabled by setting it to `''`.
