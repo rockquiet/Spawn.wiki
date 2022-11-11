@@ -1,5 +1,12 @@
 # Options
 
+### `fall-damage`
+
+**Default value**: `false`
+
+**Description**: Toggle if the player receives fall damage on teleport
+
+
 ### `teleport-on-join`
 
 **Default value**: `false`
@@ -45,11 +52,44 @@
 
 ***
 
-### `fall-damage`
+### `particle`
 
-**Default value**: `false`
+**Default value**: `PORTAL`
 
-**Description**: Toggle if the player receives fall damage on teleport
+**Description**: Which particles to spawn on teleport
+
+**Particles**: [Latest Versions](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) / [1.8](https://hub.spigotmc.org/nexus/service/local/repositories/snapshots/archive/org/spigotmc/spigot-api/1.8.8-R0.1-SNAPSHOT/spigot-api-1.8.8-R0.1-20160221.082514-43-javadoc.jar/!/org/bukkit/Effect.html)
+
+
+### `particle-amount`
+
+**Default value**: `40`
+
+**Description**: The number of particles which get used
+
+***
+
+### `sound`
+
+**Default value**: `ENTITY_ENDERMAN_TELEPORT`
+
+**Description**: Which sound to play on teleport
+
+**Sounds**: [1.8 - 1.19](https://www.andre601.ch/Spigot-Sounds/sounds/)
+
+
+### `sound-volume`
+
+**Default value**: `1.0`
+
+**Description**: The volume of the sound
+
+
+### `sound-pitch`
+
+**Default value**: `1.0`
+
+**Description**: The pitch of the sound
 
 ***
 
