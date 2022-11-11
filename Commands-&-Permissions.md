@@ -4,6 +4,12 @@
 
 **Description**: Teleport to spawn
 
+### `/spawn %player%`
+
+**Permission**: `spawn.others` _(default for op)_
+
+**Description**: Teleport another player to spawn
+
 ### `/spawn set`
 
 **Permission**: `spawn.set` _(default for op)_
