@@ -32,7 +32,7 @@
 
 **Default value**: `3` (Seconds) -> disable this feature by setting it to `0`
 
-**Description**: How long the player has to until teleporting to spawn
+**Description**: How long the player has to wait before being teleported to spawn
 
 ### `cancel-on-move`
 
@@ -80,7 +80,7 @@
 
 ### `particle-amount`
 
-**Default value**: `40` -> disable this feature by setting it to `-1`
+**Default value**: `40` -\> disable this feature by setting it to `-1`
 
 **Description**: The number of particles which get used
 
@@ -96,7 +96,7 @@
 
 ### `sound-volume`
 
-**Default value**: `1.0` -> disable this feature by setting it to `0.0`
+**Default value**: `1.0` -\> disable this feature by setting it to `0.0`
 
 **Description**: The volume of the sound
 
