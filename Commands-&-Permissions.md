@@ -1,3 +1,5 @@
+# Commands & Permissions
+
 ### `/spawn`
 
 **Permission**: `spawn.use` *(default for everyone)*
@@ -24,6 +26,8 @@
 
 * * *
 
+# Bypass Permissions
+
 ### `teleport-cooldown` bypass
 
 **Permission**: `spawn.bypass.cooldown` *(default for op)*
@@ -42,7 +46,21 @@
 
 **Description**: Bypass the teleport cancel on move
 
+### `void-teleport` bypass
+
+**Permission**: `spawn.bypass.void-teleport` *(default for op)*
+
+**Description**: Bypass the void teleport
+
+### `world-list` bypass
+
+**Permission**: `spawn.bypass.world-list` *(default for op)*
+
+**Description**: Bypass the world-list
+
 * * *
+
+# Star (*) Permissions
 
 ### All permissions
 
