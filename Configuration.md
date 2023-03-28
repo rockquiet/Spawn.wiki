@@ -1,36 +1,79 @@
 # Options
 
-### `fall-damage`
+## `plugin:`
+
+### `update-checks`
+
+**Default value**: `true`
+
+**Description**: Checks for plugin updates on server start
+
+### `list-type`
+
+**Default value**: `disabled`
+
+**Possible values**:
+- `disabled` : world-list is not used
+- `blacklist` : the plugin will not work in worlds listed below
+- `whitelist` : the plugin will only work in worlds listed below
+
+**Description**: Mode that the world-list should use
+
+### `world-list`
+
+**Default values**: "none"
+
+```yml
+world-list:
+    - ExampleEntryForWorldList
+    - AnotherExampleWorld
+```
+
+**Description**: A list of worlds on which the plugin should or should not work
+
+* * *
+
+## `fall-damage`
 
 **Default value**: `false`
 
 **Description**: Toggle if the player receives fall damage on teleport
 
-### `teleport-on-join`
+* * *
+
+## `teleport-on-join:`
 
 **Default value**: `false`
 
 **Description**: Teleports the player to spawn when joining the server
 
-### `teleport-on-first-join`
+### `only-first-join`
 
 **Default value**: `false`
 
-**Description**: Teleports the player to spawn when joining the server for the first time
+**Description**: Teleports the player to spawn only when joining the server for the first time
 
 * * *
 
-### `teleport-cooldown`
+## `teleport-cooldown:`
 
-**Default value**: `10` (Seconds) -> disable this feature by setting it to `0`
+**Default value**: `true`
+
+### `seconds`
+
+**Default value**: `10`
 
 **Description**: How long the player has to wait before teleporting to spawn again
 
 * * *
 
-### `teleport-delay`
+## `teleport-delay:`
 
-**Default value**: `3` (Seconds) -> disable this feature by setting it to `0`
+**Default value**: `true`
+
+### `seconds`
+
+**Default value**: `3`
 
 **Description**: How long the player has to wait before being teleported to spawn
 
@@ -38,17 +81,17 @@
 
 **Default value**: `true`
 
-**Description**: Toggle if the teleport should be canceled if the player moves
+**Description**: Toggle if the teleport delay should be canceled if the player moves
 
 * * *
 
-### `teleport-out-of-void`
+## `teleport-out-of-void:`
 
 **Default value**: `false`
 
 **Description**: Teleports the player to spawn when falling into the void
 
-### `void-check-height`
+### `check-height`
 
 **Default value**: `-64`
 
@@ -56,7 +99,7 @@
 
 * * *
 
-### `teleport-on-respawn`
+## `teleport-on-respawn:`
 
 **Default value**: `false`
 
@@ -68,7 +111,17 @@
 
 **Description**: Toggle if the bed spawn-point of the player should be ignored
 
+### `ignore-anchor-spawn`
+
+**Default value**: `false`
+
+**Description**: Toggle if the respawn anchor spawn-point of the player should be ignored
+
 * * *
+
+## `particles:`
+
+**Default value**: `true`
 
 ### `particle`
 
@@ -80,11 +133,15 @@
 
 ### `particle-amount`
 
-**Default value**: `40` -\> disable this feature by setting it to `-1`
+**Default value**: `40`
 
 **Description**: The number of particles which get used
 
 * * *
+
+## `sounds:`
+
+**Default value**: `true`
 
 ### `sound`
 
@@ -94,13 +151,13 @@
 
 **Sounds**: [1.8 - 1.19](https://www.andre601.ch/Spigot-Sounds/sounds/)
 
-### `sound-volume`
+### `volume`
 
-**Default value**: `1.0` -\> disable this feature by setting it to `0.0`
+**Default value**: `1.0`
 
 **Description**: The volume of the sound
 
-### `sound-pitch`
+### `pitch`
 
 **Default value**: `1.0`
 
@@ -110,6 +167,16 @@
 
 # Messages
 
-Basic formatting with `&` codes is supported.
+## Formatting
+
+[MiniMessage](https://docs.advntr.dev/minimessage/format.html) is supported on 1.18.2+ Paper based servers.
+
+[Legacy Formatting](https://minecraft.fandom.com/wiki/Formatting_codes) with `&` codes is supported on all server types and versions.
+
+* * *
+
+## Features
 
 Any message can be disabled by setting it to `''`.
+
+Remove `%prefix%` from a message if it should not use it.
