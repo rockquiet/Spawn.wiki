@@ -22,7 +22,7 @@
 
 **Permission**: `spawn.reload` *(default for op)*
 
-**Description**: Reloads the config.yml
+**Description**: Reloads all files
 
 * * *
 
