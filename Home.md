@@ -7,4 +7,4 @@
 
 ## Configuration
 * [Options](https://github.com/rockquiet/Spawn/wiki/Configuration#options)
-* [Messages](https://github.com/rockquiet/Spawn/wiki/Configuration#options)
+* [Messages](https://github.com/rockquiet/Spawn/wiki/Configuration#messages)
