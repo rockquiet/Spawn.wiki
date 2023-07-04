@@ -149,7 +149,7 @@ world-list:
 
 **Description**: Which sound to play on teleport
 
-**Sounds**: [1.8 - 1.19](https://www.andre601.ch/Spigot-Sounds/sounds/)
+**Sounds**: [1.8 - 1.20](https://www.andre601.ch/Spigot-Sounds/sounds/)
 
 ### `volume`
 
