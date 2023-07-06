@@ -52,6 +52,18 @@
 
 **Description**: Bypass the void teleport
 
+### `respawn-teleport` bypass
+
+**Permission**: `spawn.bypass.respawn-teleport` *(default for op)*
+
+**Description**: Bypass the respawn teleport
+
+### `join-teleport` bypass
+
+**Permission**: `spawn.bypass.join-teleport` *(default for op)*
+
+**Description**: Bypass the join teleport
+
 ### `world-list` bypass
 
 **Permission**: `spawn.bypass.world-list` *(default for op)*
