@@ -13,6 +13,7 @@
 **Default value**: `disabled`
 
 **Possible values**:
+
 - `disabled` : world-list is not used
 - `blacklist` : the plugin will not work in worlds listed below
 - `whitelist` : the plugin will only work in worlds listed below
@@ -23,6 +24,7 @@
 
 **Default values**: "none"
 
+**Example**:
 ```yml
 world-list:
     - ExampleEntryForWorldList
@@ -30,6 +32,35 @@ world-list:
 ```
 
 **Description**: A list of worlds on which the plugin should or should not work
+
+### `gamemode-restricted`
+
+**Default value**: `false`
+
+**Description**: Restrict the usage to specific game modes (only for players teleporting themselves)
+
+### `gamemode-list`
+
+**Default values**: "none"
+
+**Possible values**: `SURVIVAL`, `ADVENTURE`, `CREATIVE`, `SPECTATOR`
+
+**Example**:
+```yml
+gamemode-list:
+    - Survival
+    - Adventure
+```
+
+**Description**: A list of worlds on which the plugin should or should not work
+
+* * *
+
+## `use-player-head-rotation`
+
+**Default value**: `false`
+
+**Description**: Use the player's current head rotation instead of the defined one (spawn location) on teleport
 
 * * *
 
@@ -129,7 +160,7 @@ world-list:
 
 **Description**: Which particles to spawn on teleport
 
-**Particles**: [Latest Versions](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) / [1.8](https://hub.spigotmc.org/nexus/service/local/repositories/snapshots/archive/org/spigotmc/spigot-api/1.8.8-R0.1-SNAPSHOT/spigot-api-1.8.8-R0.1-20160221.082514-43-javadoc.jar/!/org/bukkit/Effect.html)
+**Particles**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) / [1.8](https://hub.spigotmc.org/nexus/service/local/repositories/snapshots/archive/org/spigotmc/spigot-api/1.8.8-R0.1-SNAPSHOT/spigot-api-1.8.8-R0.1-20160221.082514-43-javadoc.jar/!/org/bukkit/Effect.html)
 
 ### `particle-amount`
 
@@ -149,7 +180,7 @@ world-list:
 
 **Description**: Which sound to play on teleport
 
-**Sounds**: [1.8 - 1.20](https://www.andre601.ch/Spigot-Sounds/sounds/)
+**Sounds**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) / [1.8 - 1.20](https://www.andre601.ch/Spigot-Sounds/sounds/)
 
 ### `volume`
 
