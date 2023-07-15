@@ -70,6 +70,12 @@
 
 **Description**: Bypass the world-list
 
+### `gamemode-restriction` bypass
+
+**Permission**: `spawn.bypass.gamemode-restriction` *(default for op)*
+
+**Description**: Bypass the gamemode-restriction
+
 * * *
 
 # Star (*) Permissions
