@@ -1,10 +1,10 @@
 # Welcome to the Spawn Wiki
 
 ## Commands & Permissions
-* [Commands & Permissions](https://github.com/rockquiet/Spawn/wiki/Commands-&-Permissions)
-* [Bypass Permissions](https://github.com/rockquiet/Spawn/wiki/Commands-&-Permissions#bypass-permissions)
-* [Star (*) Permissions](https://github.com/rockquiet/Spawn/wiki/Commands-&-Permissions#star--permissions)
+* [Commands & Permissions](Commands-&-Permissions)
+* [Bypass Permissions](Commands-&-Permissions#bypass-permissions)
+* [Star (*) Permissions](Commands-&-Permissions#star--permissions)
 
 ## Configuration
-* [Options](https://github.com/rockquiet/Spawn/wiki/Configuration#options)
-* [Messages](https://github.com/rockquiet/Spawn/wiki/Configuration#messages)
+* [Options](Configuration#options)
+* [Messages](Configuration#messages)
