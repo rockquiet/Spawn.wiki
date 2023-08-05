@@ -25,6 +25,7 @@
 **Default values**: "none"
 
 **Example**:
+
 ```yml
 world-list:
     - ExampleEntryForWorldList
@@ -46,6 +47,7 @@ world-list:
 **Possible values**: `SURVIVAL`, `ADVENTURE`, `CREATIVE`, `SPECTATOR`
 
 **Example**:
+
 ```yml
 gamemode-list:
     - Survival
@@ -114,6 +116,13 @@ gamemode-list:
 
 **Description**: Toggle if the teleport delay should be canceled if the player moves
 
+### `blindness`
+
+**Default value**: `false`
+
+**Description**: Toggle if the player should get the blindness effect during delay
+*The effect will not work properly if a short delay time is used*
+
 * * *
 
 ## `teleport-out-of-void:`
@@ -147,6 +156,21 @@ gamemode-list:
 **Default value**: `false`
 
 **Description**: Toggle if the respawn anchor spawn-point of the player should be ignored
+
+* * *
+
+## `teleport-on-world-change:`
+
+**Default value**: `false`
+
+**Description**: Teleports the player to spawn if they enter a world other than the spawn world
+
+### `check-on-join`
+
+**Default value**: `false`
+
+**Description**: Toggle if the world should also be checked on join.
+*This can interfere with teleport on join*
 
 * * *
 
