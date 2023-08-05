@@ -121,6 +121,7 @@ gamemode-list:
 **Default value**: `false`
 
 **Description**: Toggle if the player should get the blindness effect during delay
+
 *The effect will not work properly if a short delay time is used*
 
 * * *
@@ -170,6 +171,7 @@ gamemode-list:
 **Default value**: `false`
 
 **Description**: Toggle if the world should also be checked on join.
+
 *This can interfere with teleport on join*
 
 * * *
