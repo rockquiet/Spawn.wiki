@@ -64,6 +64,12 @@
 
 **Description**: Bypass the join teleport
 
+### `world-change` bypass
+
+**Permission**: `spawn.bypass.world-change` *(default for op)*
+
+**Description**: Bypass the world change teleport
+
 ### `world-list` bypass
 
 **Permission**: `spawn.bypass.world-list` *(default for op)*
