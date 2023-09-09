@@ -32,7 +32,7 @@ world-list:
     - AnotherExampleWorld
 ```
 
-**Description**: A list of worlds on which the plugin should or should not work
+**Description**: A list of worlds where the plugin should or should not work
 
 ### `gamemode-restricted`
 
@@ -70,7 +70,7 @@ gamemode-list:
 
 **Default value**: `false`
 
-**Description**: Toggle if the player receives fall damage on teleport
+**Description**: Toggle if the player takes fall damage on teleport
 
 * * *
 
@@ -206,7 +206,7 @@ gamemode-list:
 
 **Description**: Which sound to play on teleport
 
-**Sounds**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) / [1.8 - 1.20](https://www.andre601.ch/Spigot-Sounds/sounds/)
+**Sounds**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) / [1.8 - 1.20](https://docs.andre601.ch/Spigot-Sounds/sounds/)
 
 ### `volume`
 
