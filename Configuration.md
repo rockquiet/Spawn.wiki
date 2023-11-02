@@ -228,7 +228,7 @@ gamemode-list:
 
 [MiniMessage](https://docs.advntr.dev/minimessage/format.html) is supported on 1.18.2+ Paper based servers.
 
-[Legacy Formatting](https://minecraft.fandom.com/wiki/Formatting_codes) with `&` codes is supported on all server types and versions.
+[Legacy Formatting](https://minecraft.wiki/w/Formatting_codes) with `&` codes is supported on all server types and versions.
 
 * * *
 
