@@ -28,8 +28,8 @@
 
 ```yml
 world-list:
-    - ExampleEntryForWorldList
-    - AnotherExampleWorld
+  - ExampleEntryForWorldList
+  - AnotherExampleWorld
 ```
 
 **Description**: A list of worlds where the plugin should or should not work
@@ -122,7 +122,7 @@ gamemode-list:
 
 **Description**: Toggle if the player should get the blindness effect during delay
 
-*The effect will not work properly if a short delay time is used*
+*Note: this may not work properly with very short delay times.*
 
 * * *
 
@@ -186,13 +186,13 @@ gamemode-list:
 
 **Description**: Which particles to spawn on teleport
 
-**Particles**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) / [1.8](https://hub.spigotmc.org/nexus/service/local/repositories/snapshots/archive/org/spigotmc/spigot-api/1.8.8-R0.1-SNAPSHOT/spigot-api-1.8.8-R0.1-20160221.082514-43-javadoc.jar/!/org/bukkit/Effect.html)
+**Particles**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) / [1.8](https://helpch.at/docs/1.8.8/org/bukkit/Effect.html)
 
-### `particle-amount`
+### `amount`
 
 **Default value**: `40`
 
-**Description**: The number of particles which get used
+**Description**: The number of particles to spawn
 
 * * *
 
@@ -206,7 +206,7 @@ gamemode-list:
 
 **Description**: Which sound to play on teleport
 
-**Sounds**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) / [1.8 - 1.20](https://docs.andre601.ch/Spigot-Sounds/sounds/)
+**Sounds**: [Latest Version](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) / [1.9 - 1.21](https://docs.andre601.ch/Spigot-Sounds) / [1.8](https://helpch.at/docs/1.8.8/org/bukkit/Sound.html)
 
 ### `volume`
 
